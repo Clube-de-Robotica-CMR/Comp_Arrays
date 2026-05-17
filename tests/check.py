@@ -17,7 +17,7 @@ import time
 CONFIG_PROBLEMAS = {
     "p1": {
         "pontos": 20,
-        "input_modo": "linhas_fixas",   "input_linhas": 1, # Ex: L,D e K,P
+        "input_modo": "linhas_fixas",   "input_linhas": 1, 
         "output_modo": "linhas_fixas",  "output_linhas": 1 # 1 linha de resposta
     },
     "p2": {
@@ -35,8 +35,7 @@ CONFIG_PROBLEMAS = {
         "input_indice_m": 0,       # O número M está na posição 0 da primeira linha
         "input_linhas_extras": 1,   # 1 linha de comandos após a matriz
         
-        # Se o output do problema difícil exiba a matriz final modificada:
-        "output_modo": "linhas_fixas", "output_linhas": 1  # Apenas as M linhas da matriz, sem extras
+        "output_modo": "linhas_fixas", "output_linhas": 1  
     }
 }
 
